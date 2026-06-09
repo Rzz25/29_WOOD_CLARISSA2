@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Urban Pulse Store</title>
+    <link rel="stylesheet" href="visual.css" />
+</head>
+<body>
+    <!-- Header principal con logo, navegación y carrito -->
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <span class="logo-mark">UP</span>
+                <span class="logo-text">Urban Pulse</span>
+            </a>
+            <nav class="main-nav" aria-label="Menú principal">
+                <a href="#INICIO">INICIO</a>
+                <a href="#MAN">MAN</a>
+                <a href="#WOMEN">WOMEN</a>
+                <a href="#ACCESORIOS">ACCESORIOS</a>
+                <a href="#CONTACTO">CONTACTO</a>
+            </nav>
+            <button class="cart-button" aria-label="Ver carrito de compras">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count">3</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sección hero con imagen destacada y CTA -->
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <div class="hero-copy">
+                    <p class="eyebrow">Streetwear Premium</p>
+                    <h1>Estilo e Idéntidad</h1>
+                    <p>Descubre prendas urbanas, accesorios modernos y accesorios exclusivas que elevan tu look.</p>
+                    <a href="#productos" class="btn btn-primary">Comprar Ahora</a>
+                </div>
+                <div class="hero-image">
+                    <img src="img/IMAGEN1.jpg" alt="Moda urbana estilo streetwear" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Productos destacados con grid de tarjetas -->
+        <section class="featured-section" id="productos">
+            <div class="container section-header">
+                <div>
+                    <p class="eyebrow">Colección Destacada</p>
+                    <h2>Productos más buscados</h2>
+                </div>
+                <a href="#ofertas" class="link-secondary">Ver todas las ofertas</a>
+            </div>
+            <div class="product-grid">
+                <!-- Tarjeta de producto 1 -->
+                <article class="product-card">
+                    <img src="img/IMAGEN2.jpg" alt="Camiseta negra streetwear" />
+                    <div class="product-card-body">
+                        <h3>Camiseta Oversize</h3>
+                        <p class="price">$39.99</p>
+                        <button class="btn btn-outline">Agregar al carrito</button>
+                    </div>
+                </article>
+                <!-- Tarjeta de producto 2 -->
+                <article class="product-card">
+                    <img src="img/IMAGEN3.jpg" alt="Sudadera con capucha streetwear" />
+                    <div class="product-card-body">
+                        <h3>Hoodie Oversize</h3>
+                        <p class="price">$59.00</p>
+                        <button class="btn btn-outline">Agregar al carrito</button>
+                    </div>
+                </article>
+                <!-- Tarjeta de producto 3 -->
+                <article class="product-card">
+                    <img src="img/IMAGEN4.jpg" alt="Chaqueta urbana de cuero" />
+                    <div class="product-card-body">
+                        <h3>Chaqueta Streetwear</h3>
+                        <p class="price">$129.99</p>
+                        <button class="btn btn-outline">Agregar al carrito</button>
+                    </div>
+                </article>
+                <!-- Tarjeta de producto 4 -->
+                <article class="product-card">
+                    <img src="img/IMAGEN5.jpg" alt="Pantalones cargo streetwear" />
+                    <div class="product-card-body">
+                        <h3>Pantalón Cargo</h3>
+                        <p class="price">$69.50</p>
+                        <button class="btn btn-outline">Agregar al carrito</button>
+                    </div>
+                </article>
+                <!-- Tarjeta de producto 5 -->
+                <article class="product-card">
+                    <img src="img/IMAGEN6.jpg" alt="Gorra minimalista negra" />
+                    <div class="product-card-body">
+                        <h3>Gorra Streetwear</h3>
+                        <p class="price">$24.99</p>
+                        <button class="btn btn-outline">Agregar al carrito</button>
+                    </div>
+                </article>
+                <!-- Tarjeta de producto 6 -->
+                <article class="product-card">
+                    <img src="img/IMAGEN7.jpg" alt="Zapatillas urbanas blancas" />
+                    <div class="product-card-body">
+                        <h3>Lentes</h3>
+                        <p class="price">$94.99</p>
+                        <button class="btn btn-outline">Agregar al carrito</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección de categorías con tarjetas simples -->
+        <section class="categories-section">
+            <div class="container section-header">
+                <div>
+                    <p class="eyebrow">Explora por categoría</p>
+                    <h2>Looks para cada estilo</h2>
+                </div>
+            </div>
+            <div class="categories-grid">
+                <article class="category-card" id="hombre">
+                    <div class="category-media">
+                        <img src="img/imagen10.jpg" alt="Moda para hombre" />
+                    <div class="category-copy">
+                        <h3>Hombre</h3>
+                        <p>Prendas con actitud y cortes modernos para la calle.</p>
+                    </div>
+                </article>
+                <article class="category-card" id="mujer">
+                    <div class="category-media">
+                        <img src="img/IMAGEN8.jpg" alt="Moda para mujer" />
+                    </div>
+                    <div class="category-copy">
+                        <h3>Mujer</h3>
+                        <p>Estilo femenino con toques urbanos y energía contemporánea.</p>
+                    </div>
+                </article>
+                <article class="category-card" id="ofertas">
+                    <div class="category-media">
+                        <img src="img/imagen9.jpg"  alt="ACCESORIOS"/>
+                    <div class="category-copy">
+                        <h3>Accesorios</h3>
+                        <p>Gorras, mochilas y piezas clave para completar tu outfit.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer con redes sociales y contacto -->
+    <footer class="site-footer" id="contacto">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <p class="footer-logo">Urban Pulse</p>
+                <p>Tu tienda de moda urbana con estilo fresco y cómodo.</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <h4>Contacto</h4>
+                    <p>hola@urbanpulse.com</p>
+                    <p>+54 11 2345 6789</p>
+                </div>
+                <div>
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="TikTok">TikTok</a>
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Urban Pulse. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
